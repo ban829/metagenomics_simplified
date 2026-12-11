@@ -1,0 +1,13 @@
+name: toy-metagenomics
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.10
+  - fastqc
+  - trimmomatic
+  - bowtie2
+  - samtools
+  - multiqc
+  - pandas
+  - matplotlib

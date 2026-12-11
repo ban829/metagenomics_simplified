@@ -1,0 +1,5 @@
+sample	group	SpikeIn_Y	Microbe_A_per_1000_spikein	Microbe_B_per_1000_spikein	Microbe_C_per_1000_spikein
+S1	Case	77	35701.3	10103.9	3935.06
+S2	Control	76	5105.26	41197.37	4078.95
+S3	Case	80	17537.5	7800.0	22450.0
+S4	Control	0	NA	NA	NA

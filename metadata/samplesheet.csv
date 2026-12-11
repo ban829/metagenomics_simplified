@@ -1,0 +1,5 @@
+sample_id,condition,batch,short_R1,short_R2
+S1,Case,A,data/short/S1_R1.fastq,data/short/S1_R2.fastq
+S2,Control,A,data/short/S2_R1.fastq,data/short/S2_R2.fastq
+S3,Case,B,data/short/S3_R1.fastq,data/short/S3_R2.fastq
+S4,Control,B,data/short/S4_R1.fastq,data/short/S4_R2.fastq

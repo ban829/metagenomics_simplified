@@ -1,0 +1,20 @@
+# Re-generated intermediate files and indexes
+results/host_removed/
+results/mapping/
+results/mapping/
+results/qc_trimmomatic/*.fastq*
+results/qc_trimmomatic/*.zip
+results/qc/*.zip
+results/reference_indexes/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
